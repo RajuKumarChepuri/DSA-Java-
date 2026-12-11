@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/0027-remove-element) |
 | [0283-move-zeroes](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/0283-move-zeroes) |
+| [3983-subsequence-after-one-replacement](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/3983-subsequence-after-one-replacement) |
 ## Math
 |  |
 | ------- |
@@ -29,4 +30,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/0035-search-insert-position) |
+## String
+|  |
+| ------- |
+| [3983-subsequence-after-one-replacement](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/3983-subsequence-after-one-replacement) |
 <!---LeetCode Topics End-->
