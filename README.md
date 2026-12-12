@@ -10,12 +10,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/0035-search-insert-position) |
+| [0219-contains-duplicate-ii](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/0219-contains-duplicate-ii) |
 | [0283-move-zeroes](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/0283-move-zeroes) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/0001-two-sum) |
+| [0219-contains-duplicate-ii](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/0219-contains-duplicate-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -44,4 +46,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Sliding Window
+|  |
+| ------- |
+| [0219-contains-duplicate-ii](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/0219-contains-duplicate-ii) |
 <!---LeetCode Topics End-->
