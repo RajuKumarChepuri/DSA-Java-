@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/0035-search-insert-position) |
 | [0219-contains-duplicate-ii](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/0219-contains-duplicate-ii) |
 | [0283-move-zeroes](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/0283-move-zeroes) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
@@ -51,4 +52,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/0219-contains-duplicate-ii) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
