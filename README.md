@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/0035-search-insert-position) |
 | [0219-contains-duplicate-ii](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/0219-contains-duplicate-ii) |
 | [0283-move-zeroes](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/0283-move-zeroes) |
+| [0724-find-pivot-index](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/0724-find-pivot-index) |
 | [1732-find-the-highest-altitude](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/1732-find-the-highest-altitude) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -64,5 +65,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0724-find-pivot-index](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/0724-find-pivot-index) |
 | [1732-find-the-highest-altitude](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/1732-find-the-highest-altitude) |
 <!---LeetCode Topics End-->
