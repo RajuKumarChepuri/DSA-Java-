@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/1732-find-the-highest-altitude) |
+| [1992-find-all-groups-of-farmland](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Prefix Sum
 |  |
@@ -75,4 +77,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/0303-range-sum-query-immutable) |
+## Depth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/1992-find-all-groups-of-farmland) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
