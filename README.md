@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/1732-find-the-highest-altitude) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/0027-remove-element) |
 | [0283-move-zeroes](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/0283-move-zeroes) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3983-subsequence-after-one-replacement](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/3983-subsequence-after-one-replacement) |
 ## Math
 |  |
@@ -47,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3983-subsequence-after-one-replacement](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/3983-subsequence-after-one-replacement) |
 ## Greedy
 |  |
