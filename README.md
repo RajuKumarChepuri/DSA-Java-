@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/0009-palindrome-number) |
+| [0319-bulb-switcher](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/0319-bulb-switcher) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Search
 |  |
@@ -124,4 +125,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/RajuKumarChepuri/DSA-Java-/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
